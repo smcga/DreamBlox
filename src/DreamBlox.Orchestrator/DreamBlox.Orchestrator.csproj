@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../DreamBlox.Core/DreamBlox.Core.csproj" />
+    <ProjectReference Include="../DreamBlox.Infrastructure/DreamBlox.Infrastructure.csproj" />
+    <ProjectReference Include="../DreamBlox.Validation/DreamBlox.Validation.csproj" />
+  </ItemGroup>
+</Project>

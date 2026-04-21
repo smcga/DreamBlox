@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DreamBlox.App.MainPage"
+             Title="DreamBlox">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="10">
+            <Label Text="DreamBlox" FontSize="30" />
+            <Picker Title="Project Template" ItemsSource="{Binding Templates}" ItemDisplayBinding="{Binding Name}" SelectedItem="{Binding SelectedTemplate}" />
+            <Editor Placeholder="Tell DreamBlox what to change" HeightRequest="120" Text="{Binding Prompt}" />
+            <HorizontalStackLayout>
+                <Button Text="Submit" Command="{Binding SubmitCommand}" />
+                <Button Text="Cancel" Command="{Binding CancelCommand}" />
+                <Button Text="Parent Mode" Command="{Binding ToggleParentModeCommand}" />
+            </HorizontalStackLayout>
+            <Label Text="{Binding ChildStatusText}" FontAttributes="Bold" />
+            <Label Text="{Binding ChildResultText}" />
+            <Editor Placeholder="It's broken / change this" HeightRequest="80" Text="{Binding Feedback}" />
+            <Label Text="Task History" FontAttributes="Bold" />
+            <CollectionView HeightRequest="180" ItemsSource="{Binding TaskHistory}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <VerticalStackLayout>
+                            <Label Text="{Binding TaskRunId}" FontSize="12" />
+                            <Label Text="{Binding Status}" />
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            <VerticalStackLayout IsVisible="{Binding IsParentMode}">
+                <Label Text="Parent / Developer Diagnostics" FontAttributes="Bold" />
+                <Entry Placeholder="Model Name" Text="{Binding Settings.ModelName}" />
+                <Entry Placeholder="Retry Limit" Text="{Binding RetryLimitText}" />
+                <Entry Placeholder="Task Timeout Seconds" Text="{Binding TimeoutText}" />
+                <Entry Placeholder="Budget Placeholder" Text="{Binding Settings.BudgetPlaceholder}" />
+                <Editor HeightRequest="120" Text="{Binding LogsText}" />
+                <Editor HeightRequest="120" Text="{Binding ChangedFilesText}" />
+                <Editor HeightRequest="120" Text="{Binding ValidationOutputText}" />
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
