@@ -1,0 +1,32 @@
+{
+  "name": "dreamblox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "vite --config src/frontend/vite.config.ts",
+    "dev:backend": "tsx watch src/backend/server.ts",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "vite build --config src/frontend/vite.config.ts",
+    "build:backend": "tsc -p src/backend/tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fastify": "^5.2.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@fastify/cors": "^10.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.1"
+  }
+}

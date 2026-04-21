@@ -1,0 +1,9 @@
+{
+  "name": "RobloxAlphaOne",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$path": "src"
+    }
+  }
+}
