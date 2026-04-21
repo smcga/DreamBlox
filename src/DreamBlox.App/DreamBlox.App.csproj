@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0-windows10.0.19041.0</TargetFrameworks>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Maui.Controls" Version="8.0.92" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../DreamBlox.Core/DreamBlox.Core.csproj" />
+    <ProjectReference Include="../DreamBlox.Orchestrator/DreamBlox.Orchestrator.csproj" />
+    <ProjectReference Include="../DreamBlox.Infrastructure/DreamBlox.Infrastructure.csproj" />
+    <ProjectReference Include="../DreamBlox.Validation/DreamBlox.Validation.csproj" />
+  </ItemGroup>
+</Project>

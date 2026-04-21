@@ -1,0 +1,11 @@
+{
+  "name": "RobloxAlphaOne",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Main": {
+        "$path": "src/Main.server.luau"
+      }
+    }
+  }
+}
