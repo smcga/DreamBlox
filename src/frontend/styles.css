@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #f8fbff; margin: 0; }
+.app { max-width: 900px; margin: 0 auto; padding: 16px; }
+textarea, select, input { width: 100%; margin: 8px 0 12px; padding: 8px; }
+button { margin-right: 8px; padding: 8px 12px; }
+.result { background: #fff; border: 1px solid #d8e6ff; padding: 8px; }
+li { cursor: pointer; margin: 4px 0; }
+pre { background: #111; color: #d8f8d8; padding: 12px; overflow: auto; }
